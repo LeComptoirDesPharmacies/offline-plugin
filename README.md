@@ -1,4 +1,15 @@
 ﻿<div align="center">
+
+<div>
+<h2>Deprecated</h2>
+
+<p>
+  This project is no longer maintained by Le comptoir des pharmacies as we've stopped using it.<br/>
+  Please feel free to fork it and contact us, we will gladly point to your fork here in the doc
+</p>
+</div>
+
+<hr/>
 <h2>Forked from <a href="https://github.com/NekR/offline-plugin" alt="original-offline-plugin">NekR offline-plugin</a></h2>
 
   <h1><code>offline-plugin</code> for webpack</h1>
